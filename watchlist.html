@@ -1,0 +1,174 @@
+<!-- My Watchlist --> 
+<!DOCTYPE html> 
+ 
+<html class="dark" lang="en"><head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/> 
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script> 
+<script id="tailwind-config"> 
+        tailwind.config = { 
+            darkMode: "class", 
+            theme: { 
+                extend: { 
+                    colors: { 
+                        "primary": "#137fec", 
+                        "background-light": "#f6f7f8", 
+                        "background-dark": "#101922", 
+                    }, 
+                    fontFamily: { 
+                        "display": ["Work Sans"] 
+                    }, 
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"}, 
+                }, 
+            }, 
+        } 
+    </script> 
+<title>My Watchlist</title> 
+<style> 
+    body { 
+      min-height: max(884px, 100dvh); 
+    } 
+  </style> 
+  </head> 
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white min-h-screen"> 
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden max-w-[480px] mx-auto border-x border-gray-200 dark:border-gray-800"> 
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-100 dark:border-gray-800"> 
+<a href="market_dashboard.html" class="text-gray-900 dark:text-white flex size-12 shrink-0 items-center justify-start"> 
+<span class="material-symbols-outlined">menu</span> 
+</a> 
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Watchlist</h2> 
+<div class="flex w-12 items-center justify-end"> 
+<a href="market_dashboard.html" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-gray-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"> 
+<span class="material-symbols-outlined">search</span> 
+</a> 
+</div> 
+</div> 
+<div class="flex flex-col gap-1 p-4"> 
+<div class="flex items-center justify-between mb-2"> 
+<span class="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">Market Open</span> 
+<span class="text-xs font-medium text-primary">Live Updates</span> 
+</div> 
+</div> 
+<div class="flex flex-col"> 
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50"> 
+<a href="stock_details.html" class="flex items-center gap-4"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-gray-700" data-alt="Nintendo company logo on a white background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtXSfj6gZNLGEZMr9qVRFmgY6RjUDwydZUztQhJ62MEbbumRKex0kf9Qxv4LEsjE3uKG3uQaiTClCWwLHDjWqdg3VfJfEhx1RG5BTDrK9iG-CH4VJnDFYoIR0xtEClbCEzNesjPrEah3RJ-CMUzPvD79kOC68UoADWQfPs8MxV3NQewX5esZSLaBt0ia4APXb0Nn0wQ5nYx6XbeHxukP38mpGavkd07XP1b5HFj6slrFz2NbvfcLpbDbX_-FKbfz5t-5mk-7wee0ce");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Nintendo (NTDOY)</p> 
+<p class="text-[#1380ec] text-sm font-semibold leading-normal line-clamp-2">$13.45 (+1.2%)</p> 
+</div> 
+</a> 
+<div class="shrink-0 flex items-center gap-3"> 
+<span class="material-symbols-outlined text-gray-400 text-xl">notifications_active</span> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-[#283039] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input checked="" class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50"> 
+<a href="stock_details.html" class="flex items-center gap-4"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-gray-700" data-alt="Sony corporate logo on black background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQlirehqYM69vE2aSm1Ka6yCv2DwqTsaZYSz4m64X_6xd4LRUuk-LM3KPNL_3dBps58J0YGW0u-3Yvm-1aUwCreWHN_fpBi8JAPQIxqYqH1pHL2-sXPC_wZugzTboA4Axhk1SwLhFvCig5gDxRj6xgJax4LYUNgge0YOchaYOqxG-KbraTaQnVyH9HbjlPCYFKcb3ciFiAe_90VeahcleeC1u7iIssRMOWZFgrQRsp905NMKwwMOhMwPK9eVFOWaekMgh6OZDGDJPM");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Sony (SONY)</p> 
+<p class="text-red-500 text-sm font-semibold leading-normal line-clamp-2">$88.20 (-0.45%)</p> 
+</div> 
+</a> 
+<div class="shrink-0 flex items-center gap-3"> 
+<span class="material-symbols-outlined text-gray-400 text-xl">notifications</span> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-[#283039] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50"> 
+<a href="stock_details.html" class="flex items-center gap-4"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-gray-700" data-alt="Microsoft windows colored square logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCikEgW3rMy2SGyqbcG0yd-kel2772c5LKL_h2aP51xDFUyIafEuamZq-RqcJ399T9qPBbYO5LTw0VRLQWMxD8vMhujUcKlgsOwqD7LH72Z9CR2zWrEwjLB82Clo0_j4ij_nwRXaQQr2bmumBlPT6c_bXlOBJPzL6u3ZJqtHRF0PIMKRx_fZBiVYMs1rZPdLd65uDEuAyvbXrwNOow7RODrVtQZ0TFPQ04n8EEqR8vRZvSqTmK_8tUjJ9Pd0VHp9JeWkOgQF3g0YqwF");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Microsoft (MSFT)</p> 
+<p class="text-[#1380ec] text-sm font-semibold leading-normal line-clamp-2">$415.10 (+0.12%)</p> 
+</div> 
+</a> 
+<div class="shrink-0 flex items-center gap-3"> 
+<span class="material-symbols-outlined text-gray-400 text-xl">notifications_active</span> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-[#283039] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input checked="" class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50"> 
+<a href="stock_details.html" class="flex items-center gap-4"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-gray-700" data-alt="Electronic Arts EA sports logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5kvggp0ZODebJeBBaPKp2UwblJzucBq3WbODTf1UX6Srw6S-x8D5-rO7KVHAJb4on-DLLsMAoXTzeTu6FUZ73y-1Wy9F4R5uGR_E1gPBErJi1rHu3Xi6GTciarFv868StsCxspJy-s0GUSOeI4NupRRw_FUwix49p5tFN7CYpdbJrNpR5ttrMa-76jPZ7_zw_oCydS2qGL-dy4u9Ud3CKqB9vlZUhf0p3v7Uo0UgFlksSSc8E7RUIUdwqrfcWC5rceMbqhyI7gLt4");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Electronic Arts (EA)</p> 
+<p class="text-red-500 text-sm font-semibold leading-normal line-clamp-2">$142.30 (-1.1%)</p> 
+</div> 
+</a> 
+<div class="shrink-0 flex items-center gap-3"> 
+<span class="material-symbols-outlined text-gray-400 text-xl">notifications</span> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-[#283039] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50"> 
+<a href="stock_details.html" class="flex items-center gap-4"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-gray-700" data-alt="Ubisoft logo swirly icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuHBXrwOCtMqdvzIEutj9EZkOLTO4_zZFs_QurZVqKDKKefiHf1Af6kiRi52zXe0Q-6btxilXM-_pRHhM-lyP-2rQ3UNbUX29cOAD_DD3RHxTVjWwxYpnAgejeApZKQBqsElpwYCCDQN_Da-vf1OtUF22LpJFmwjiQhLJ8jSHRn8TbcmQU0zTU-zwj-o8k7ttTi2u1Vn68yBuW1SsQ1mRTto_GfkEzMOFxmBMFcDGahCXpyQntz-dxo2dyEafCCL8ud9OpQdzCfQtV");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Ubisoft (UBSFY)</p> 
+<p class="text-[#1380ec] text-sm font-semibold leading-normal line-clamp-2">$21.15 (+0.65%)</p> 
+</div> 
+</a> 
+<div class="shrink-0 flex items-center gap-3"> 
+<span class="material-symbols-outlined text-gray-400 text-xl">notifications</span> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-[#283039] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+</div> 
+<div class="p-6 mt-4"> 
+<a href="market_dashboard.html" class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-4 px-6 text-white font-bold transition-opacity hover:opacity-90 active:scale-[0.98]"> 
+<span class="material-symbols-outlined">add_circle</span> 
+<span>Add Stocks</span> 
+</a> 
+</div> 
+<div class="mt-4 px-4 pb-12"> 
+<h3 class="text-gray-900 dark:text-white text-md font-bold mb-4">Trending Sector News</h3> 
+<div class="flex flex-col gap-4"> 
+<div class="bg-gray-100 dark:bg-gray-800/40 p-3 rounded-xl flex gap-3"> 
+<div class="h-16 w-16 bg-cover bg-center rounded-lg flex-shrink-0" data-alt="Abstract colorful gaming background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoPiM9EhJ-u7cYtnihx0X9-AaPSvjWgFfIlGgiRcnHj7ANmCwZ33LyTovFXLnfGbkVGhjbvMVT9G-0y-6ZjE-iNLvzzsfK2A4T-r0IlMnVSa1OvJifoN5KngFdB2u_fTJr8KgAMDBl6ixgpa_SZWGCer0ZlZAc6vEIAJez9S3u8Vwc3-6hm0gfplbY6CA9FsKe5KY-b6IOCbA9Mmamy9ZOXHTxtcDar2oi6rYsP8gar2cEkv6X70DZzAPX_19n2wZEAScUGkty5c3x");'></div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-xs text-primary font-bold uppercase">Industry News</p> 
+<p class="text-sm font-medium text-gray-900 dark:text-gray-200 line-clamp-2">Mobile gaming revenue hits record highs in Q3 report.</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+<div class="fixed bottom-0 left-0 right-0 max-w-[480px] mx-auto bg-background-light dark:bg-[#111418] border-t border-gray-200 dark:border-gray-800 flex justify-around py-3 px-2 z-20"> 
+<a href="watchlist.html" class="flex flex-col items-center gap-1 text-primary"> 
+<span class="material-symbols-outlined">monitoring</span> 
+<span class="text-[10px] font-medium">Watchlist</span> 
+</a> 
+<a href="news.html" class="flex flex-col items-center gap-1 text-gray-400"> 
+<span class="material-symbols-outlined">newspaper</span> 
+<span class="text-[10px] font-medium">News</span> 
+</a> 
+<a href="watchlist.html" class="flex flex-col items-center gap-1 text-gray-400"> 
+<span class="material-symbols-outlined">account_balance_wallet</span> 
+<span class="text-[10px] font-medium">Portfolio</span> 
+</a> 
+<a href="notification_settings.html" class="flex flex-col items-center gap-1 text-gray-400"> 
+<span class="material-symbols-outlined">settings</span> 
+<span class="text-[10px] font-medium">Settings</span> 
+</a> 
+</div> 
+</div> 
+</body></html>

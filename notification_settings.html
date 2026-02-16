@@ -1,0 +1,188 @@
+<!-- Notification Settings --> 
+<!DOCTYPE html> 
+ 
+<html class="dark" lang="en"><head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/> 
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script> 
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<script id="tailwind-config"> 
+        tailwind.config = { 
+            darkMode: "class", 
+            theme: { 
+                extend: { 
+                    colors: { 
+                        "primary": "#8c25f4", 
+                        "background-light": "#f7f5f8", 
+                        "background-dark": "#191022", 
+                        "accent-blue": "#00d2ff", 
+                    }, 
+                    fontFamily: { 
+                        "display": ["Space Grotesk"] 
+                    }, 
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"}, 
+                }, 
+            }, 
+        } 
+    </script> 
+<style> 
+        .material-symbols-outlined { 
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; 
+        } 
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+        } 
+    </style> 
+<style> 
+    body { 
+      min-height: max(884px, 100dvh); 
+    } 
+  </style> 
+  </head> 
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen"> 
+<div class="relative mx-auto max-w-[430px] min-h-screen bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden border-x border-primary/10"> 
+<!-- TopAppBar --> 
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 backdrop-blur-md bg-opacity-80"> 
+<a href="market_dashboard.html" class="text-primary flex size-12 shrink-0 items-center justify-start"> 
+<span class="material-symbols-outlined cursor-pointer">arrow_back_ios</span> 
+</a> 
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Notification Settings</h2> 
+</div> 
+<!-- Scrollable Content --> 
+<div class="pb-12"> 
+<!-- Market Alerts Section --> 
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider px-4 pb-2 pt-6">Market Alerts</h3> 
+<!-- Price Alerts ListItem --> 
+<div class="flex items-center gap-4 bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between mb-1"> 
+<div class="flex items-center gap-4"> 
+<div class="text-accent-blue flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12 border border-primary/20"> 
+<span class="material-symbols-outlined">trending_up</span> 
+</div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Price Alerts</p> 
+<p class="text-slate-500 dark:text-[#ab9cba] text-sm font-normal leading-normal line-clamp-2">Notify when tracked gaming stocks change by &gt;3%</p> 
+</div> 
+</div> 
+<div class="shrink-0"> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-[#302839] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all duration-200"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input checked="" class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<!-- Breaking News ListItem --> 
+<div class="flex items-center gap-4 bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between mb-1"> 
+<div class="flex items-center gap-4"> 
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12 border border-primary/20"> 
+<span class="material-symbols-outlined">bolt</span> 
+</div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Breaking News</p> 
+<p class="text-slate-500 dark:text-[#ab9cba] text-sm font-normal leading-normal line-clamp-2">Major studio mergers and acquisitions</p> 
+</div> 
+</div> 
+<div class="shrink-0"> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-[#302839] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all duration-200"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input checked="" class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<!-- Daily Summary ListItem --> 
+<div class="flex items-center gap-4 bg-white/50 dark:bg-white/5 px-4 min-h-[72px] py-2 justify-between"> 
+<div class="flex items-center gap-4"> 
+<div class="text-accent-blue flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12 border border-primary/20"> 
+<span class="material-symbols-outlined">wb_sunny</span> 
+</div> 
+<div class="flex flex-col justify-center"> 
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Daily Summary</p> 
+<p class="text-slate-500 dark:text-[#ab9cba] text-sm font-normal leading-normal line-clamp-2">Morning and evening market recaps</p> 
+</div> 
+</div> 
+<div class="shrink-0"> 
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-[#302839] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all duration-200"> 
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div> 
+<input class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+</div> 
+<!-- Customize Section Header --> 
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider px-4 pb-2 pt-8">Customization</h3> 
+<!-- Do Not Disturb Control --> 
+<div class="mx-4 mb-4 rounded-xl bg-white/50 dark:bg-white/5 p-4 border border-primary/5"> 
+<div class="flex items-center justify-between mb-4"> 
+<div class="flex items-center gap-3"> 
+<span class="material-symbols-outlined text-primary">do_not_disturb_on</span> 
+<p class="text-slate-900 dark:text-white font-medium">Do Not Disturb</p> 
+</div> 
+<label class="relative flex h-[24px] w-[44px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-[#302839] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all duration-200"> 
+<div class="h-full w-[20px] rounded-full bg-white shadow-md"></div> 
+<input checked="" class="invisible absolute" type="checkbox"/> 
+</label> 
+</div> 
+<div class="flex gap-4"> 
+<div class="flex-1"> 
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">From</p> 
+<div class="bg-slate-200 dark:bg-[#302839] rounded-lg p-3 text-center text-slate-900 dark:text-white font-bold border border-primary/10"> 
+                            22:00 
+                        </div> 
+</div> 
+<div class="flex-1"> 
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">Until</p> 
+<div class="bg-slate-200 dark:bg-[#302839] rounded-lg p-3 text-center text-slate-900 dark:text-white font-bold border border-primary/10"> 
+                            08:00 
+                        </div> 
+</div> 
+</div> 
+</div> 
+<!-- Sound Effects Section --> 
+<div class="mx-4 mb-4 rounded-xl bg-white/50 dark:bg-white/5 p-4 border border-primary/5"> 
+<div class="flex items-center gap-3 mb-4"> 
+<span class="material-symbols-outlined text-accent-blue">vibration</span> 
+<p class="text-slate-900 dark:text-white font-medium">Notification Sound</p> 
+</div> 
+<div class="space-y-2"> 
+<div class="flex items-center justify-between p-3 rounded-lg bg-primary/20 border border-primary/30"> 
+<div class="flex items-center gap-3"> 
+<span class="material-symbols-outlined text-primary text-sm">music_note</span> 
+<span class="text-slate-900 dark:text-white text-sm font-medium">8-Bit Level Up (Default)</span> 
+</div> 
+<span class="material-symbols-outlined text-primary">check_circle</span> 
+</div> 
+<div class="flex items-center justify-between p-3 rounded-lg hover:bg-white/10 transition-colors cursor-pointer"> 
+<div class="flex items-center gap-3"> 
+<span class="material-symbols-outlined text-slate-400 text-sm">music_note</span> 
+<span class="text-slate-600 dark:text-slate-300 text-sm">Arcade Coin Drop</span> 
+</div> 
+</div> 
+<div class="flex items-center justify-between p-3 rounded-lg hover:bg-white/10 transition-colors cursor-pointer"> 
+<div class="flex items-center gap-3"> 
+<span class="material-symbols-outlined text-slate-400 text-sm">music_note</span> 
+<span class="text-slate-600 dark:text-slate-300 text-sm">Classic Blip</span> 
+</div> 
+</div> 
+<div class="flex items-center justify-between p-3 rounded-lg hover:bg-white/10 transition-colors cursor-pointer"> 
+<div class="flex items-center gap-3"> 
+<span class="material-symbols-outlined text-slate-400 text-sm">music_note</span> 
+<span class="text-slate-600 dark:text-slate-300 text-sm">Game Over Tone</span> 
+</div> 
+</div> 
+</div> 
+</div> 
+<!-- Quick Action Footer --> 
+<div class="px-4 mt-8"> 
+<a href="market_dashboard.html" class="flex items-center justify-center w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(140,37,244,0.4)] transition-all"> 
+                    SAVE CHANGES 
+                </a> 
+<p class="text-center text-xs text-slate-500 dark:text-[#ab9cba] mt-4"> 
+                    Settings are synced across your mobile and desktop devices. 
+                </p> 
+</div> 
+</div> 
+<!-- Decorative background elements (neon glow) --> 
+<div class="fixed top-[-10%] right-[-20%] w-[300px] h-[300px] bg-primary/20 blur-[100px] rounded-full pointer-events-none"></div> 
+<div class="fixed bottom-[10%] left-[-20%] w-[250px] h-[250px] bg-accent-blue/10 blur-[80px] rounded-full pointer-events-none"></div> 
+</div> 
+</body></html>

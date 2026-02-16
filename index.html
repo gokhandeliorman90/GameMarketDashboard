@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>GameMarket App Prototype</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8c25f4",
+                        "background-light": "#f7f5f8",
+                        "background-dark": "#191022",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col items-center justify-center p-4">
+
+    <div class="max-w-md w-full bg-white dark:bg-[#283039] rounded-2xl shadow-xl p-8 border border-primary/20">
+        <h1 class="text-3xl font-bold text-center mb-2 text-primary">GameMarket</h1>
+        <p class="text-center text-slate-500 dark:text-gray-400 mb-8">App Prototype Navigation</p>
+
+        <div class="space-y-3">
+            <a href="market_dashboard.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">Market Dashboard</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+            
+            <a href="news.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">Gaming News</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+
+            <a href="watchlist.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">My Watchlist</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+
+            <a href="stock_details.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">Stock Details (Nintendo)</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+
+            <a href="set_price_alert.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">Set Price Alert</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+
+            <a href="notification_settings.html" class="block w-full p-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-primary/10 dark:hover:bg-primary/20 border border-transparent hover:border-primary transition-all flex items-center justify-between group">
+                <span class="font-medium">Notification Settings</span>
+                <span class="text-primary opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+            </a>
+        </div>
+        
+        <p class="text-center text-xs text-slate-400 mt-8">Click any link to view the screen</p>
+    </div>
+
+</body>
+</html>

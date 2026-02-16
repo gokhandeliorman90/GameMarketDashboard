@@ -1,0 +1,250 @@
+<!-- Market Dashboard --> 
+<html class="dark"><head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/> 
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script> 
+<script id="tailwind-config"> 
+    tailwind.config = { 
+      darkMode: "class", 
+      theme: { 
+        extend: { 
+          colors: { 
+            "primary": "#137fec", 
+            "background-light": "#f6f7f8", 
+            "background-dark": "#101922", 
+            "gaming-neon": "#00ff9d", 
+            "gaming-red": "#ff4655", 
+            "card-dark": "#1a242f" 
+          }, 
+          fontFamily: { 
+            "display": ["Work Sans"] 
+          }, 
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"}, 
+        }, 
+      }, 
+    } 
+  </script> 
+<style> 
+    body { 
+      min-height: max(884px, 100dvh); 
+    } 
+  </style> 
+  </head> 
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen"> 
+<div class="max-w-[430px] mx-auto min-h-screen shadow-2xl relative bg-background-light dark:bg-background-dark overflow-x-hidden"> 
+<!-- TopAppBar --> 
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50"> 
+<div class="text-primary flex size-12 shrink-0 items-center"> 
+<span class="material-symbols-outlined text-3xl">sports_esports</span> 
+</div> 
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Market Dashboard</h2> 
+<div class="flex w-12 items-center justify-end"> 
+<a href="notification_settings.html" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-slate-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"> 
+<span class="material-symbols-outlined">account_circle</span> 
+</a> 
+</div> 
+</div> 
+<!-- SearchBar --> 
+<div class="px-4 py-3"> 
+<label class="flex flex-col min-w-40 h-12 w-full"> 
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm"> 
+<div class="text-slate-400 dark:text-[#9dabb9] flex bg-white dark:bg-[#283039] items-center justify-center pl-4"> 
+<span class="material-symbols-outlined">search</span> 
+</div> 
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-white dark:bg-[#283039] focus:border-none h-full placeholder:text-slate-400 dark:placeholder:text-[#9dabb9] px-4 pl-2 text-base font-normal leading-normal" placeholder="Search companies, tickers..." value=""/> 
+</div> 
+</label> 
+</div> 
+<!-- Chips (Filters) --> 
+<div class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar"> 
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-5 shadow-lg shadow-primary/20"> 
+<p class="text-white text-sm font-semibold leading-normal">All</p> 
+</div> 
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#283039] px-5 border border-slate-200 dark:border-slate-700"> 
+<p class="text-slate-700 dark:text-white text-sm font-medium leading-normal">Gainers</p> 
+</div> 
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#283039] px-5 border border-slate-200 dark:border-slate-700"> 
+<p class="text-slate-700 dark:text-white text-sm font-medium leading-normal">Losers</p> 
+</div> 
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#283039] px-5 border border-slate-200 dark:border-slate-700"> 
+<p class="text-slate-700 dark:text-white text-sm font-medium leading-normal">Console</p> 
+</div> 
+</div> 
+<!-- SectionHeader --> 
+<div class="flex items-center justify-between px-4 pb-2 pt-6"> 
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Top Movers</h3> 
+<span class="text-primary text-sm font-semibold">See all</span> 
+</div> 
+<!-- Carousel (Top Movers) --> 
+<div class="flex overflow-x-auto no-scrollbar"> 
+<div class="flex items-stretch px-4 py-2 gap-4"> 
+<a href="stock_details.html" class="flex flex-col gap-3 rounded-xl min-w-[160px] bg-white dark:bg-card-dark p-3 border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg flex flex-col relative" data-alt="Gaming controller on a blue background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAFVE2UgUR8guc-4f_oi-3szY2BVTcM1Xp1UIX-uDUqqwEgZ9j6RZwdvKCpk3XnMlzNrsQuhvz0pqFo_0_3XDGc27YyEDbeYvkaPkVdHn54dBpvox3ZjKzy56tyjISOg6Gyrif2zS3Aca8-dcYlkmYR3UJ1oPUGKXipcoNyLH5Fm-WWwKsHb3nnYQ_yLVEpJLTtUyqR9pzAQMxha7pJPnABBEifjzFQRfbGh9141rBEaUd3dYndiO_yytyiwtNHOuqOTpTjv6zEl2Y");'> 
+<div class="absolute top-2 right-2 bg-gaming-neon/20 backdrop-blur-md px-2 py-0.5 rounded text-[10px] text-gaming-neon font-bold">LIVE</div> 
+</div> 
+<div> 
+<p class="text-gaming-neon text-base font-bold leading-normal">NTDOY +4.2%</p> 
+<p class="text-slate-500 dark:text-[#9dabb9] text-xs font-medium leading-normal">Nintendo Co.</p> 
+</div> 
+</a> 
+<div class="flex flex-col gap-3 rounded-xl min-w-[160px] bg-white dark:bg-card-dark p-3 border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg flex flex-col" data-alt="Neon gaming setup with monitors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjvTvZtdTlgD6n-OpcdWt-p4SRFOtHVrJ9rjwg9D10VNxL-8dBTEH5PH1VT1LVIgh05fREvveixIzBzWtLhqVgSrQvG9Cr8Ey7GQwXVRw0SlXJY1MTnQhvR__MFYN8H-7RQsWVnMh8buNU25cDcfZ8kja1L-MVB7Uz0TwU49hbFuOHfpAsCxwEuQRDI6NrxlqDuoCgcmD-g8OKMVV4NuToIPtqoB8lWwOcffvSDcsPI0lSp7PHGxdaIKVvXfBcYgNkqxicmAS9oilZ");'></div> 
+<div> 
+<p class="text-gaming-red text-base font-bold leading-normal">SONY -1.5%</p> 
+<p class="text-slate-500 dark:text-[#9dabb9] text-xs font-medium leading-normal">Sony Group</p> 
+</div> 
+</div> 
+<div class="flex flex-col gap-3 rounded-xl min-w-[160px] bg-white dark:bg-card-dark p-3 border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg flex flex-col" data-alt="Abstract colorful light streaks" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcdZJin9j97pZeK1iEdqcijpPnbDut-GaFi-itspck3bZnuRAZlPBDCUDdmpIms60EANWNjY47HVioMVq7W_7BVXC_xQfJ2qyW1UTKfS4EAmKiRNfuf_DPC3oRLnFmNxO4ceWU8mM05tOVepg_3DdskszbbLncVTZdsgwwtMBv6TVsi7nW0mqSg1yc0Vo7G8V3lvU6Pkd65GYjDnsD7PVBVJBNynHMR7r-AsiSyitj5Ih8XG3_ko-gKcK9BJ_eXVOVKd511j6kZN1Y");'></div> 
+<div> 
+<p class="text-gaming-neon text-base font-bold leading-normal">MSFT +0.8%</p> 
+<p class="text-slate-500 dark:text-[#9dabb9] text-xs font-medium leading-normal">Microsoft Corp</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+<!-- SectionHeader --> 
+<div class="flex items-center justify-between px-4 pb-2 pt-6"> 
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Market Watchlist</h3> 
+<span class="material-symbols-outlined text-slate-400">filter_list</span> 
+</div> 
+<!-- Vertical List (Major Stocks) --> 
+<div class="px-4 flex flex-col gap-3 pb-24"> 
+<!-- List Item 1 --> 
+<a href="stock_details.html" class="flex items-center justify-between p-4 bg-white dark:bg-card-dark rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="flex items-center gap-3"> 
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden"> 
+<span class="material-symbols-outlined text-primary">videogame_asset</span> 
+</div> 
+<div> 
+<p class="text-slate-900 dark:text-white font-bold">EA</p> 
+<p class="text-slate-500 dark:text-slate-400 text-xs">Electronic Arts</p> 
+</div> 
+</div> 
+<div class="flex-1 px-4"> 
+<!-- Mock Sparkline --> 
+<div class="h-8 w-full flex items-end gap-0.5"> 
+<div class="bg-gaming-neon h-[40%] w-full rounded-t-sm opacity-60"></div> 
+<div class="bg-gaming-neon h-[60%] w-full rounded-t-sm opacity-70"></div> 
+<div class="bg-gaming-neon h-[50%] w-full rounded-t-sm opacity-80"></div> 
+<div class="bg-gaming-neon h-[80%] w-full rounded-t-sm opacity-90"></div> 
+<div class="bg-gaming-neon h-[100%] w-full rounded-t-sm"></div> 
+</div> 
+</div> 
+<div class="text-right"> 
+<p class="text-slate-900 dark:text-white font-bold">$142.12</p> 
+<p class="text-gaming-neon text-xs font-bold">+2.34%</p> 
+</div> 
+</a> 
+<!-- List Item 2 --> 
+<a href="stock_details.html" class="flex items-center justify-between p-4 bg-white dark:bg-card-dark rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="flex items-center gap-3"> 
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden"> 
+<span class="material-symbols-outlined text-primary">cloud</span> 
+</div> 
+<div> 
+<p class="text-slate-900 dark:text-white font-bold">TTWO</p> 
+<p class="text-slate-500 dark:text-slate-400 text-xs">Take-Two Inter.</p> 
+</div> 
+</div> 
+<div class="flex-1 px-4"> 
+<!-- Mock Sparkline --> 
+<div class="h-8 w-full flex items-end gap-0.5"> 
+<div class="bg-gaming-red h-[100%] w-full rounded-t-sm opacity-60"></div> 
+<div class="bg-gaming-red h-[80%] w-full rounded-t-sm opacity-70"></div> 
+<div class="bg-gaming-red h-[90%] w-full rounded-t-sm opacity-80"></div> 
+<div class="bg-gaming-red h-[60%] w-full rounded-t-sm opacity-90"></div> 
+<div class="bg-gaming-red h-[40%] w-full rounded-t-sm"></div> 
+</div> 
+</div> 
+<div class="text-right"> 
+<p class="text-slate-900 dark:text-white font-bold">$168.45</p> 
+<p class="text-gaming-red text-xs font-bold">-1.21%</p> 
+</div> 
+</a> 
+<!-- List Item 3 --> 
+<a href="stock_details.html" class="flex items-center justify-between p-4 bg-white dark:bg-card-dark rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="flex items-center gap-3"> 
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden"> 
+<span class="material-symbols-outlined text-primary">terminal</span> 
+</div> 
+<div> 
+<p class="text-slate-900 dark:text-white font-bold">U</p> 
+<p class="text-slate-500 dark:text-slate-400 text-xs">Unity Software</p> 
+</div> 
+</div> 
+<div class="flex-1 px-4"> 
+<!-- Mock Sparkline --> 
+<div class="h-8 w-full flex items-end gap-0.5"> 
+<div class="bg-gaming-neon h-[30%] w-full rounded-t-sm opacity-60"></div> 
+<div class="bg-gaming-neon h-[40%] w-full rounded-t-sm opacity-70"></div> 
+<div class="bg-gaming-neon h-[60%] w-full rounded-t-sm opacity-80"></div> 
+<div class="bg-gaming-neon h-[55%] w-full rounded-t-sm opacity-90"></div> 
+<div class="bg-gaming-neon h-[75%] w-full rounded-t-sm"></div> 
+</div> 
+</div> 
+<div class="text-right"> 
+<p class="text-slate-900 dark:text-white font-bold">$34.19</p> 
+<p class="text-gaming-neon text-xs font-bold">+5.12%</p> 
+</div> 
+</a> 
+<!-- List Item 4 --> 
+<a href="stock_details.html" class="flex items-center justify-between p-4 bg-white dark:bg-card-dark rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm"> 
+<div class="flex items-center gap-3"> 
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden"> 
+<span class="material-symbols-outlined text-primary">token</span> 
+</div> 
+<div> 
+<p class="text-slate-900 dark:text-white font-bold">RBLX</p> 
+<p class="text-slate-500 dark:text-slate-400 text-xs">Roblox Corp</p> 
+</div> 
+</div> 
+<div class="flex-1 px-4"> 
+<!-- Mock Sparkline --> 
+<div class="h-8 w-full flex items-end gap-0.5"> 
+<div class="bg-gaming-red h-[60%] w-full rounded-t-sm opacity-60"></div> 
+<div class="bg-gaming-red h-[70%] w-full rounded-t-sm opacity-70"></div> 
+<div class="bg-gaming-red h-[50%] w-full rounded-t-sm opacity-80"></div> 
+<div class="bg-gaming-red h-[55%] w-full rounded-t-sm opacity-90"></div> 
+<div class="bg-gaming-red h-[30%] w-full rounded-t-sm"></div> 
+</div> 
+</div> 
+<div class="text-right"> 
+<p class="text-slate-900 dark:text-white font-bold">$40.82</p> 
+<p class="text-gaming-red text-xs font-bold">-0.88%</p> 
+</div> 
+</a> 
+</div> 
+<!-- Bottom Navigation (Mobile) --> 
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 flex justify-around items-center py-3 z-[60]"> 
+<a href="market_dashboard.html" class="flex flex-col items-center gap-1 text-primary"> 
+<span class="material-symbols-outlined">analytics</span> 
+<span class="text-[10px] font-bold">Market</span> 
+</a> 
+<a href="news.html" class="flex flex-col items-center gap-1 text-slate-400"> 
+<span class="material-symbols-outlined">newspaper</span> 
+<span class="text-[10px] font-medium">News</span> 
+</a> 
+<a href="watchlist.html" class="flex flex-col items-center gap-1 text-slate-400"> 
+<span class="material-symbols-outlined">star</span> 
+<span class="text-[10px] font-medium">Watchlist</span> 
+</a> 
+<a href="notification_settings.html" class="flex flex-col items-center gap-1 text-slate-400"> 
+<span class="material-symbols-outlined">settings</span> 
+<span class="text-[10px] font-medium">Settings</span> 
+</a> 
+</div> 
+</div> 
+<style> 
+    .no-scrollbar::-webkit-scrollbar { 
+      display: none; 
+    } 
+    .no-scrollbar { 
+      -ms-overflow-style: none; 
+      scrollbar-width: none; 
+    } 
+  </style> 
+</body></html>

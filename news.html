@@ -1,0 +1,172 @@
+<!-- Gaming Industry News --> 
+<!DOCTYPE html> 
+ 
+<html class="dark" lang="en"><head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/> 
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script> 
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/> 
+<script id="tailwind-config"> 
+        tailwind.config = { 
+            darkMode: "class", 
+            theme: { 
+                extend: { 
+                    colors: { 
+                        "primary": "#137fec", 
+                        "background-light": "#f6f7f8", 
+                        "background-dark": "#101922", 
+                    }, 
+                    fontFamily: { 
+                        "display": ["Work Sans"] 
+                    }, 
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"}, 
+                }, 
+            }, 
+        } 
+    </script> 
+<title>Gaming Industry News</title> 
+<style> 
+    body { 
+      min-height: max(884px, 100dvh); 
+    } 
+  </style> 
+  </head> 
+<body class="bg-background-light dark:bg-background-dark font-display"> 
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden"> 
+<!-- TopAppBar --> 
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50 border-b border-gray-200 dark:border-gray-800"> 
+<a href="market_dashboard.html" class="text-gray-900 dark:text-white flex size-12 shrink-0 items-center"> 
+<span class="material-symbols-outlined">menu</span> 
+</a> 
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Gaming Industry News</h2> 
+<div class="flex w-12 items-center justify-end"> 
+<a href="notification_settings.html" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-gray-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"> 
+<span class="material-symbols-outlined">notifications</span> 
+</a> 
+</div> 
+</header> 
+<!-- Chips --> 
+<div class="flex gap-3 p-4 overflow-x-auto no-scrollbar"> 
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-6"> 
+<p class="text-white text-sm font-semibold leading-normal">All News</p> 
+</div> 
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-6"> 
+<p class="text-gray-700 dark:text-white text-sm font-medium leading-normal">Market</p> 
+</div> 
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-6"> 
+<p class="text-gray-700 dark:text-white text-sm font-medium leading-normal">Acquisition</p> 
+</div> 
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-6"> 
+<p class="text-gray-700 dark:text-white text-sm font-medium leading-normal">Product Launch</p> 
+</div> 
+</div> 
+<!-- SectionHeader --> 
+<div class="px-4 pt-4"> 
+<h2 class="text-gray-900 dark:text-white text-[24px] font-bold leading-tight tracking-[-0.015em]">Breaking News</h2> 
+</div> 
+<!-- Featured Card --> 
+<div class="p-4 @container"> 
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-xl bg-white dark:bg-[#1c2127] overflow-hidden"> 
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Stock market chart with gaming controllers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_aUbQz-b7oC9HZDsNCTGN29JrJoE0JGv9kbSGVraUks9erUqH_PcReqnSB6Lk0tpSqDudTDkSKQkLKlO5s7pSChOKFAXAq5hftvSVJ0CGubM_gSbSKlY_Vlw2BmKjvnxGD9JoBVVpyk5plfh-JERCXef9iqaBv9wLg6WirvcYHlK-ocg6OJ-C_sIcRbKeS6MwaZSWcQ_MmLYPVp0z8A4_xmtk0ABum-Wwo5Lm0JGFvLij0TG3k4URj_IKruznE9LypnHg7U5nCx-G");'></div> 
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-5"> 
+<div class="flex items-center gap-2"> 
+<span class="px-2 py-1 rounded-md bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-wider">Top Story</span> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-medium">Market Watch • 45m ago</p> 
+</div> 
+<p class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-tight">Ubisoft's new release boosts stock by 15% in early trading following record pre-orders</p> 
+<div class="flex items-center justify-between mt-2"> 
+<div class="flex items-center gap-2"> 
+<span class="material-symbols-outlined text-green-500 text-sm">trending_up</span> 
+<span class="text-green-500 text-sm font-bold">+15.2%</span> 
+</div> 
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-semibold"> 
+<span>Read More</span> 
+</button> 
+</div> 
+</div> 
+</div> 
+</div> 
+<!-- SectionHeader --> 
+<div class="px-4 pt-6"> 
+<h2 class="text-gray-900 dark:text-white text-[20px] font-bold leading-tight tracking-[-0.015em]">Market Updates</h2> 
+</div> 
+<!-- List Items (News Feed) --> 
+<div class="flex flex-col gap-1 px-4 pb-8"> 
+<div class="flex items-center gap-4 bg-white dark:bg-[#1c2127] px-4 min-h-[92px] py-3 justify-between rounded-xl mb-3 shadow-sm"> 
+<div class="flex items-center gap-4 flex-1"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 shrink-0" data-alt="Sony headquarters building entrance" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8axU08m46FvGpDu9a5A4H5tK8-6PGHYTmf4UuHuowoCYdvewJR3afn_NrTUKD6JTIXZ6VGHClB4BupPMcYE9k3XtRLatS9nNZku0-HxzZ41WdhpCJAZt53h262G6hwOXlyBKDWJ3MlHV-0GlKxvV6G1shkdpzsbaRf6eG2F8jd1_lJwpbbY8JguBwRC0UgtLZ4Ufj7_gOhlsGvNh2EKCEMZpMSaVdLeAcNglaUF2m00mVfNLBAdGthoRjkHxi-fB6Pd00yDDF75o_");'></div> 
+<div class="flex flex-col justify-center gap-1"> 
+<p class="text-gray-900 dark:text-white text-sm font-bold leading-snug line-clamp-2">Sony Interactive Entertainment announces record-breaking hardware sales</p> 
+<div class="flex items-center gap-2"> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">Finance Today</p> 
+<span class="text-gray-300 dark:text-gray-700">•</span> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">3h ago</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-white dark:bg-[#1c2127] px-4 min-h-[92px] py-3 justify-between rounded-xl mb-3 shadow-sm"> 
+<div class="flex items-center gap-4 flex-1"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 shrink-0" data-alt="Microsoft and Activision logos combined" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZDpTEw-cTbLIjbNNVHjET-XZPfjeN-cDaeIc7dQDpDbpnQm_4bcGGboMLFrzFwFKVDVlQRM9y5AFPcGEKtSEHt3_TQjogUyf0QwM0H3q8Lnmbw3EevhcuDK83mfvzwHa8ljSS1wlwDSZ60iJazvgTiPRZalMr-9i9WQBQpnHO6NaFE1RkErboIxRTLw64DGbxYmqVT_ICtJ-mgq8qQv1RTCyiH7UJizT_6CZG2ERu9WcTxNfVVbRlV2E7aKg2u9yy1bsqoIWi2rHH");'></div> 
+<div class="flex flex-col justify-center gap-1"> 
+<p class="text-gray-900 dark:text-white text-sm font-bold leading-snug line-clamp-2">Microsoft's Activision Blizzard deal faces final regulatory hurdle in UK</p> 
+<div class="flex items-center gap-2"> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">Reuters Tech</p> 
+<span class="text-gray-300 dark:text-gray-700">•</span> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">5h ago</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-white dark:bg-[#1c2127] px-4 min-h-[92px] py-3 justify-between rounded-xl mb-3 shadow-sm"> 
+<div class="flex items-center gap-4 flex-1"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 shrink-0" data-alt="Abstract glowing circuit board" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCsXUGlQ_g_MA3XwyFRuRk2x00RmqW7jAck3A880fx55Q9OlGCGE7xYzO4Wr3uC01-JixCCd_4ghGIi2ys1BhlLpwkOfNdXSq4xHTRju15JxGhEXtZ76uGOoCIVbx59fOPHL_7FXQH0Kt2jbiy9-SdITB_vtKNVDHHSnO8Oxu_4V-mWC7OKHxZQ8q7vHb9O7UDtespPScrzbd7HESiPH1rSYUY5iWQWOb-_J_B92Eu33UmP2P74NC3i403v30QoeQkxNIJ9ufodYxn");'></div> 
+<div class="flex flex-col justify-center gap-1"> 
+<p class="text-gray-900 dark:text-white text-sm font-bold leading-snug line-clamp-2">Nintendo stock stabilizes as rumors of Switch 2 announcement gain traction</p> 
+<div class="flex items-center gap-2"> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">Nikkei Asia</p> 
+<span class="text-gray-300 dark:text-gray-700">•</span> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">8h ago</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+<div class="flex items-center gap-4 bg-white dark:bg-[#1c2127] px-4 min-h-[92px] py-3 justify-between rounded-xl mb-3 shadow-sm"> 
+<div class="flex items-center gap-4 flex-1"> 
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 shrink-0" data-alt="Cyberpunk style gaming setup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpcS6VxaemY_r6cEwJsJthqAQm-Jny50dUl7jv9E1dtPRpPS2SSZlyl0-bEb0uzJutIIYe8Jk4LY2qiTypi9JnOJvCD-L1BleDbdM2oXKipflWewUIt1hIuCv_KR8Nf3ILznjbniBIGCBUCFUfuprQc2PtrKAbfC8J3XblxrPuhlG9P0sW6_OusIPmPqgVdBbrCddgNdGT1deurXHDAdpuUHe6a8Buh_EZUe77LeftQ_xbFTs9aypmRdE2RZD_VRMC-CbrMxNQ_rix");'></div> 
+<div class="flex flex-col justify-center gap-1"> 
+<p class="text-gray-900 dark:text-white text-sm font-bold leading-snug line-clamp-2">Embracer Group sells Gearbox Entertainment to Take-Two for $460 Million</p> 
+<div class="flex items-center gap-2"> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">Industry Wire</p> 
+<span class="text-gray-300 dark:text-gray-700">•</span> 
+<p class="text-gray-500 dark:text-[#9dabb9] text-xs font-normal">12h ago</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+</div> 
+<!-- Bottom Navigation Spacer --> 
+<div class="h-20"></div> 
+<!-- Floating Bottom Nav --> 
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 flex justify-around items-center h-16 px-4 z-50"> 
+<a href="news.html" class="flex flex-col items-center justify-center gap-1 text-primary"> 
+<span class="material-symbols-outlined">newspaper</span> 
+<span class="text-[10px] font-bold">News</span> 
+</a> 
+<a href="market_dashboard.html" class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-[#9dabb9]"> 
+<span class="material-symbols-outlined">show_chart</span> 
+<span class="text-[10px] font-medium">Stocks</span> 
+</a> 
+<a href="market_dashboard.html" class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-[#9dabb9]"> 
+<span class="material-symbols-outlined">search</span> 
+<span class="text-[10px] font-medium">Explore</span> 
+</a> 
+<a href="notification_settings.html" class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-[#9dabb9]"> 
+<span class="material-symbols-outlined">person</span> 
+<span class="text-[10px] font-medium">Profile</span> 
+</a> 
+</nav> 
+</div> 
+</body></html>
